@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang ="en">
+    <head>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+        <title>Jeopardy Home Page</title>
+        <link href = "stylesheet.css" rel = "stylesheet">
+    </head>
+    <body>
+        <div class = "container">
+            <div class = 'category'> <h2 id = "cname">PEOPLE</h2> </div>
+            <div class = 'category'> <h2 id = "cname">HISTORY</h2> </div>
+            <div class = 'category'> <h2 id = "cname">INVENTORS</h2></div>
+            <div class = 'category'> <h2 id = "cname">MUSIC</h2></div>
+            <div class = 'category'> <h2 id = "cname">NEW YORK</h2></div>
+
+
+            <div class = "money" onclick = "Hint_Box_Text(Hints_200, Answers_200, 0, 200)"><h2> $200 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_200, Answers_200, 1, 200)"><h2> $200 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_200, Answers_200, 2, 200)"><h2> $200 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_200, Answers_200, 3, 200)"><h2> $200 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_200, Answers_200, 4, 200)"><h2> $200 </h2></div>
+            
+            <div class = "money" onclick = "Hint_Box_Text(Hints_400, Answers_400, 0, 400)"><h2> $400 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_400, Answers_400, 1, 400)"><h2> $400 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_400, Answers_400, 2, 400)"><h2> $400 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_400, Answers_400, 3, 400)"><h2> $400 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_400, Answers_400, 4, 400)"><h2> $400 </h2></div>
+            
+            <div class = "money" onclick = "Hint_Box_Text(Hints_600, Answers_600, 0, 600)"><h2> $600 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_600, Answers_600, 1, 600)"><h2> $600 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_600, Answers_600, 2, 600)"><h2> $600 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_600, Answers_600, 3, 600)"><h2> $600 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_600, Answers_600, 4, 600)"><h2> $600 </h2></div>
+           
+            <div class = "money" onclick = "Hint_Box_Text(Hints_800, Answers_800, 0, 800)"><h2> $800 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_800, Answers_800, 1, 800)"><h2> $800 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_800, Answers_800, 2, 800)"><h2> $800 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_800, Answers_800, 3, 800)"><h2> $800 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_800, Answers_800, 4, 800)"><h2> $800 </h2></div>
+            
+            <div class = "money" onclick = "Hint_Box_Text(Hints_1000, Answers_1000, 0, 1000)"><h2> $1000 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_1000, Answers_1000, 1, 1000)"><h2> $1000 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_1000, Answers_1000, 2, 1000)"><h2> $1000 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_1000, Answers_1000, 3, 1000)"><h2> $1000 </h2></div>
+            <div class = "money" onclick = "Hint_Box_Text(Hints_1000, Answers_1000, 4, 1000)"><h2> $1000 </h2></div>
+
+        </div>
+        <div id = "Hint_Box" class = "hidden">
+                <button id = "Close_Button" onclick = "Close_Hint()">X</button>
+                <div> <h1 id = "Hint_Text"></h1></div>
+        </div>
+        <div id = "Title_Screen" class = "Show_Title_Screen">
+            <div id = "Title_Screen_Text" class = "Show_No_Animation hidden">
+                <h1 id = "Top"> Welcome to Yacc</h1>
+                <h1 id = "Bottom"> Jeopardy</h1>
+                <button id = "Start_Button" onclick = "Menu_Start()"> Start </button>
+            </div>
+
+            <div id = "Player_Menu" class = "hidden">
+                <h1 class = "Gen_Texts"> How Many Players are playing?</h1>
+                <div>
+                    <button id = "counter" onclick = "Total_Click(1)"> + </button>
+                    <span class = "Gen_Texts" id = "Total_Clicks"> 0 </span>
+                    <button  id = "counter" onclick = "Total_Click(-1)"> - </button>
+                </div>
+                <button onclick = "Close_Screen()"> Let's Play! </button>
+             </div>
+        </div>
+        <div id = 'Player_Card_Container'></div>
+        </div>
+        <template id = "Player_Card_Template">
+            <div class = Player_Card>
+                <img class = "Player_Icon">
+                    <h1 class = Player_Name></h1>
+                    <div class = "Score_Container">
+                        <h2 class = "Point_Text">0</h2>
+                    </div>
+            </div>
+        </template>
+    </body>
+     <script src = "script.js"></script>
+</html>
